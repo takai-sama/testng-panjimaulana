@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Test  Gabungan">
+    <test name="HR Management Tests">
+        <classes>
+            <class name="com.juaracoding.KaryawanTest" />
+            <class name="com.juaracoding.DivisiTest" />
+        </classes>
+    </test>
+</suite>
